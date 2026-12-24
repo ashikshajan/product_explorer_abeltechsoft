@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as AppColors.splashBackground -->
+    <color name="splash_background">#0F5C5C</color>
+    <color name="launcher_background">#FFFFFF</color>
+</resources>

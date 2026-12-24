@@ -1,4 +1,4 @@
-package com.example.product_explorer_abeltechsoft
+package abeltechsoft.ashik
 
 import io.flutter.embedding.android.FlutterActivity
 
