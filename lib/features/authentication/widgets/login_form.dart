@@ -59,6 +59,7 @@ class _LoginFormState extends State<LoginForm> {
               autofillHints: const [AutofillHints.username],
               decoration: const InputDecoration(
                 labelText: AppStrings.username,
+                floatingLabelBehavior: FloatingLabelBehavior.never,
                 prefixIcon: Icon(Icons.person_outline),
               ),
               validator: (value) => (value ?? '').trim().isEmpty
@@ -74,6 +75,7 @@ class _LoginFormState extends State<LoginForm> {
               onFieldSubmitted: (_) => _submit(),
               decoration: InputDecoration(
                 labelText: AppStrings.password,
+                floatingLabelBehavior: FloatingLabelBehavior.never,
                 prefixIcon: const Icon(Icons.lock_outline),
                 suffixIcon: IconButton(
                   icon: Icon(

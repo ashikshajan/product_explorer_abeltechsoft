@@ -20,7 +20,12 @@ class SettingsScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text(AppStrings.settingsTitle)),
       body: ListView(
-        padding: const EdgeInsets.symmetric(horizontal: AppDimensions.spaceLg),
+        padding: EdgeInsets.fromLTRB(
+          AppDimensions.spaceLg,
+          0,
+          AppDimensions.spaceLg,
+          AppDimensions.spaceLg + MediaQuery.paddingOf(context).bottom,
+        ),
         children: [
           Section(
             title: AppStrings.appearance,

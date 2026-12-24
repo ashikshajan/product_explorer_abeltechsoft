@@ -82,6 +82,23 @@ void main() {
       expect(api.requests, hasLength(3));
     });
 
+    testWidgets('scrolls the last product above the nav bar', (tester) async {
+      api = FakeApi(productCount: 12);
+      await pumpApp(tester, api);
+      await tester.pumpAndSettle();
+      await tester.fling(
+        find.byType(ProductGrid),
+        const Offset(0, -3000),
+        8000,
+      );
+      await tester.pumpAndSettle();
+      final lastCard = find.widgetWithText(ProductCard, 'Product 12');
+      expect(
+        tester.getRect(lastCard).bottom,
+        lessThan(tester.getRect(find.byType(NavigationBar)).top),
+      );
+    });
+
     testWidgets('fills a tablet screen without scrolling', (tester) async {
       api = FakeApi(productCount: 60);
       await pumpApp(tester, api, size: const Size(1032, 1376));

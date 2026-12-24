@@ -20,7 +20,12 @@ class ProfileScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text(AppStrings.profileTitle)),
       body: ListView(
-        padding: const EdgeInsets.all(AppDimensions.spaceLg),
+        padding: EdgeInsets.fromLTRB(
+          AppDimensions.spaceLg,
+          AppDimensions.spaceLg,
+          AppDimensions.spaceLg,
+          AppDimensions.spaceLg + MediaQuery.paddingOf(context).bottom,
+        ),
         children: [
           Center(child: _Avatar(imageUrl: user?.image)),
           const SizedBox(height: AppDimensions.spaceLg),

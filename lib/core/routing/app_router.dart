@@ -50,7 +50,7 @@ abstract final class AppRouter {
           path: _loginPath,
           builder: (context, state) => const LoginScreen(),
         ),
-        // Same order as the bottom navigation.
+
         StatefulShellRoute.indexedStack(
           builder: (context, state, shell) => HomeShell(shell: shell),
           branches: [

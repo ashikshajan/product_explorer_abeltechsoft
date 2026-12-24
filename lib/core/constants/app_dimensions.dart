@@ -20,5 +20,7 @@ abstract final class AppDimensions {
   static const double logoSize = 72;
   static const double avatarSize = 96;
   static const double cartImageSize = 72;
+  static const double navBarHeight = 68;
+  static const double navBarMaxWidth = 440;
   static const double toastOffset = 96;
 }

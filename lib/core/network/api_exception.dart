@@ -34,7 +34,6 @@ class ApiException implements Exception {
   final ApiErrorType type;
   final int? statusCode;
 
-  /// Safe to show to the user.
   String get message => switch (type) {
     ApiErrorType.noConnection => AppStrings.noConnection,
     ApiErrorType.timeout => AppStrings.timeout,

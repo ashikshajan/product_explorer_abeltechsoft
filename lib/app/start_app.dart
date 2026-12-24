@@ -20,7 +20,6 @@ import '../features/settings/services/settings_storage.dart';
 import 'app.dart';
 import 'app_config.dart';
 
-/// Creates the services and starts the app. Used by every main file.
 Future<void> startApp(AppConfiguration config) async {
   WidgetsFlutterBinding.ensureInitialized();
 

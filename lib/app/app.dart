@@ -46,7 +46,7 @@ class _ProductExplorerAppState extends State<ProductExplorerApp> {
     repository: widget.authRepository,
   );
 
-  // Kept in state so a rebuild doesn't reset navigation.
+
   late final GoRouter _router = AppRouter.create(
     auth: _auth,
     initialLocation: widget.initialLocation,

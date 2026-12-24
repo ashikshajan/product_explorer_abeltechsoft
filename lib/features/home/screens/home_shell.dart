@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import '../../../core/constants/app_strings.dart';
 import '../../cart/providers/cart_provider.dart';
 import '../../cart/widgets/cart_badge.dart';
+import '../widgets/floating_nav_bar.dart';
 
 class HomeShell extends StatelessWidget {
   const HomeShell({super.key, required this.shell});
@@ -25,9 +26,11 @@ class HomeShell extends StatelessWidget {
       },
       child: Scaffold(
         body: shell,
-        bottomNavigationBar: NavigationBar(
+        // Lets the content scroll behind the floating bar.
+        extendBody: true,
+        bottomNavigationBar: FloatingNavBar(
           selectedIndex: shell.currentIndex,
-          onDestinationSelected: _open,
+          onSelected: _open,
           destinations: [
             const NavigationDestination(
               icon: Icon(Icons.storefront_outlined),

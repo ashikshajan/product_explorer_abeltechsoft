@@ -76,7 +76,6 @@ class ApiClient {
       throw ApiException.fromStatus(response.statusCode);
     }
 
-    // Bad JSON ends up as a FormatException or TypeError.
     try {
       return parser(jsonDecode(utf8.decode(response.bodyBytes)) as Body);
     } catch (error, stackTrace) {
@@ -99,7 +98,6 @@ class ApiClient {
     }
   }
 
-  /// Don't log headers or bodies, they contain passwords and tokens.
   void _log(http.Request request, String outcome) {
     if (_config.enableLogs) {
       debugPrint('${request.method} ${request.url} → $outcome');

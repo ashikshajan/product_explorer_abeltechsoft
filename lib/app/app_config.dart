@@ -1,7 +1,5 @@
 enum Environment { dev, staging, production }
 
-// Settings for each environment. Don't put secrets here.
-// DummyJSON has only one host, so the base URL is the same for now.
 class AppConfigurations {
   static const dev = AppConfiguration(
     environment: Environment.dev,

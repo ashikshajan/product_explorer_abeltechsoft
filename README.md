@@ -68,7 +68,7 @@ adds moves to their account when they sign in.
 
 ### General
 
-- Bottom navigation with Home, Favourites, Cart and Profile
+- Floating navigation bar with Home, Favourites, Cart and Profile
 - Portrait only
 - Light, dark or device theme, remembered after a restart
 - Prices in rupees (₹) with Indian number formatting
@@ -203,7 +203,7 @@ answers the API requests in memory.
 | Type | Tests | What it checks | Example |
 | --- | --- | --- | --- |
 | Unit | 64 | Logic without a screen: models, providers, repositories and the API client | `cart_provider_test.dart` checks quantities, totals and stock limits |
-| Widget | 44 | Screens: opens them in memory, then taps and types like a user | `cart_screens_test.dart` adds a product and checks the cart |
+| Widget | 45 | Screens: opens them in memory, then taps and types like a user | `cart_screens_test.dart` adds a product and checks the cart |
 
 Most tests use the real app code with a fake API server and in-memory storage,
 so they also check that the layers work together. There are no integration tests
@@ -282,7 +282,7 @@ lib/
 │   ├── utils/              Formatting
 │   └── widgets/            Reusable skeleton, message, banner, toast and other widgets
 └── features/
-    ├── home/               Bottom navigation around the main screens
+    ├── home/               Floating nav bar around the main screens
     ├── splash/             Shown while the saved session is read
     ├── authentication/     Login, guest mode, tokens and logout
     ├── products/           Listing, search, filters and details
